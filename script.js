@@ -8,16 +8,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.2 }
+  { threshold: 0.18 }
 );
 
 revealNodes.forEach((node) => observer.observe(node));
-
-const glow = document.querySelector(".cursor-glow");
-
-if (glow) {
-  window.addEventListener("pointermove", (event) => {
-    glow.style.left = `${event.clientX}px`;
-    glow.style.top = `${event.clientY}px`;
-  });
-}
