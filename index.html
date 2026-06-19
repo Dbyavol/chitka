@@ -3,191 +3,265 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="В поиске драмы - московский проект камерных читок современных пьес по ролям: без подготовки, с обсуждением, юмором и теплым кругом." />
+  <meta name="description" content="В поиске драмы - камерные читки современных пьес по ролям в Москве: читать, слушать, обсуждать и знакомиться с современным театром." />
   <title>В поиске драмы</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oranienbaum&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oranienbaum&family=Oswald:wght@700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="В начало">В поиске драмы</a>
-      <nav class="nav" aria-label="Основная навигация">
-        <a href="#format">Формат</a>
-        <a href="#story">История</a>
-        <a href="#plays">Пьесы</a>
-        <a href="#join">Записаться</a>
-      </nav>
-      <a class="icon-link" href="https://t.me/tut_drama" target="_blank" rel="noopener" aria-label="Открыть канал в Telegram">TG</a>
-    </div>
+    <a class="brand" href="#top" aria-label="В начало">В поиске драмы</a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#about">О проекте</a>
+      <a href="#process">Как проходит</a>
+      <a href="#why">Зачем идти</a>
+      <a href="#formats">Форматы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-link" href="https://t.me/tut_drama" target="_blank" rel="noopener">Канал</a>
   </header>
 
   <main id="top">
-    <section class="hero">
-      <div class="container hero-layout">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Москва · камерные читки современных пьес</p>
-          <h1>Читаем по ролям, обсуждаем и шутим шутки</h1>
-          <p class="lead">
-            «В поиске драмы» - это встречи для тех, кто любит театр, текст и живую компанию.
-            Пьеса открывается прямо на встрече, роли распределяются на месте, а после чтения
-            все говорят о чувствах, авторе, процессе и внезапных открытиях. Можно читать роль
-            или остаться зрителем.
+    <section class="hero section-band">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Читки современных пьес по ролям</p>
+        <h1>В поиске драмы</h1>
+      </div>
+      <div class="hero-media reveal">
+        <img src="assets/hero-meeting.jpg" alt="Участники читки сидят кругом в уютном пространстве" />
+        <div class="hero-panel">
+          <p class="hero-mark" aria-hidden="true">***</p>
+          <p class="hero-lead">
+            Собираемся читать пьесы, пробовать роли, слушать друг друга и говорить о том,
+            что происходит с текстом прямо сейчас.
           </p>
-          <div class="actions">
-            <a class="button primary" href="https://t.me/purpur_finch?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D0%B0%D1%81%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%82%D0%BA%D1%83.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B1%D0%BB%D0%B8%D0%B6%D0%B0%D0%B9%D1%88%D0%B0%D1%8F%3F" target="_blank" rel="noopener">Записаться на читку</a>
-            <a class="button secondary" href="https://t.me/tut_drama" target="_blank" rel="noopener">Смотреть канал</a>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://t.me/tut_drama" target="_blank" rel="noopener">Подписаться на канал</a>
+            <a class="button button-secondary hero-button" href="#formats">Узнать про форматы</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="hero-visual reveal">
-          <img src="assets/hero-poster.jpg" alt="Афиша читки проекта В поиске драмы" />
+    <section id="about" class="section about">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <h2>ЧТО ЗА ДРАМА?</h2>
+          <div class="about-text">
+            <p>
+              «В поиске драмы» - это проект читок для всех желающих. Мы собираемся,
+              чтобы читать современные пьесы по ролям, обсуждать, спорить и шутить шутки.
+            </p>
+            <p>
+              Наши встречи - это безопасная сцена, где каждый может попробовать себя
+              в роли героя или остаться зрителем. Мы ценим открытость, юмор и смелость
+              пробовать новое. А еще любим вместе ходить в театр.
+            </p>
+            <p>
+              Мы читаем современных драматургов и очень радуемся, когда они приходят
+              к нам на встречи. Нашими гостями уже были Дмитрий Данилов, Надя Алексеева,
+              Петр Вяткин, Валерия Темкина и др.
+            </p>
+          </div>
+        </div>
+        <div class="about-media reveal">
+          <img src="assets/about-reading.jpg" alt="Участница читки читает текст с телефона" />
         </div>
       </div>
     </section>
 
-    <section class="stats-band" aria-label="Проект в цифрах">
-      <div class="container stats-grid">
-        <article>
-          <strong>17</strong>
-          <span>открытых читок за первый год</span>
-        </article>
-        <article>
-          <strong>5</strong>
-          <span>закрытых встреч для своих</span>
-        </article>
-        <article>
-          <strong>15+</strong>
-          <span>прочитанных авторов</span>
-        </article>
-        <article>
-          <strong>7</strong>
-          <span>локаций: бары, кофейни, галереи</span>
-        </article>
+    <section id="process" class="section process">
+      <div class="section-heading reveal">
+        <h2>А КАК ПРОХОДИТ ЧИТКА?</h2>
       </div>
-    </section>
-
-    <section id="format" class="section container">
-      <div class="section-title reveal">
-        <p class="eyebrow">Как проходит встреча</p>
-        <h2>Низкий порог входа, высокий уровень игры</h2>
-      </div>
-
-      <div class="steps">
-        <article class="step reveal">
+      <div class="process-grid">
+        <article class="process-item reveal">
           <span>01</span>
-          <h3>Собираемся небольшим кругом</h3>
-          <p>Обычно 10-20 мест. Можно прийти одному, с другом, читать роль или просто слушать.</p>
+          <h3>Собираемся</h3>
+          <p>Приходим в уютное пространство Москвы: бар, кофейню, галерею или другое место, где легко разговаривать.</p>
         </article>
-        <article class="step reveal">
+        <article class="process-item reveal">
           <span>02</span>
-          <h3>Открываем текст на месте</h3>
-          <p>Подготовка не нужна: пьеса часто держится в секрете, роли распределяются среди желающих.</p>
+          <h3>Разбираем роли</h3>
+          <p>Роли распределяются на месте. Если сегодня хочется наблюдать, можно просто слушать.</p>
         </article>
-        <article class="step reveal">
+        <article class="process-item reveal">
           <span>03</span>
-          <h3>Читаем с телефонов</h3>
-          <p>Без экзамена и пафоса: живой темп, случайные интонации, смешное и точное рождаются в моменте.</p>
+          <h3>Читаем с листа</h3>
+          <p>Без подготовки и давления. Ошибки, паузы и неожиданные интонации становятся частью процесса.</p>
         </article>
-        <article class="step reveal">
+        <article class="process-item reveal">
           <span>04</span>
-          <h3>Обсуждаем после</h3>
-          <p>Говорим про автора, текст, роли, чувства и то, почему сцена вдруг оказалась очень близко.</p>
+          <h3>Обсуждаем</h3>
+          <p>После чтения говорим о тексте, персонажах, смыслах, авторе и о том, что вдруг отозвалось лично.</p>
         </article>
       </div>
     </section>
 
-    <section id="story" class="section story">
-      <div class="container story-layout">
-        <div class="story-copy reveal">
-          <p class="eyebrow">Откуда все началось</p>
-          <h2>Проект вырос из желания разделить хороший театральный опыт с близкими</h2>
-          <p>
-            Настя впервые оказалась внутри читки как участница в Петербурге, у проекта @chitkaspb.
-            Потом предложила провести читку в Москве, нашла помещение, позвала друзей - и процесс
-            запустился. Теперь у проекта есть открытые встречи, камерные события для компаний,
-            гости-драматурги, походы в театр и даже свой организованный спектакль.
-          </p>
+    <section id="why" class="section why">
+      <div class="section-heading reveal">
+        <h2>ЗАЧЕМ ПРИХОДИТЬ НА ЧИТКУ?</h2>
+      </div>
+
+      <div class="audience-block reveal">
+        <div class="audience-title">
+          <span>01</span>
+          <h3>Для любителей</h3>
         </div>
-        <div class="quote reveal">
-          <p>«Реальность все делает сама, если с ней не спорить, а идти в параллель»</p>
-          <span>из заметки проекта о нетеатральных пространствах</span>
+        <div class="benefits">
+          <article>
+            <h4>Тренируем публичные выступления</h4>
+            <p>Вы читаете в спокойной среде, где ошибки - это норма. Голос звучит увереннее, а страх постепенно отступает.</p>
+          </article>
+          <article>
+            <h4>Знакомимся с классными людьми</h4>
+            <p>Читка объединяет: вместе смеемся над абсурдными репликами, ищем смыслы и создаем что-то живое.</p>
+          </article>
+          <article>
+            <h4>Говорим о серьезном</h4>
+            <p>Обсуждение помогает выйти из рутины, встретиться с актуальными текстами и театральными темами.</p>
+          </article>
+          <article>
+            <h4>Пробуем новые роли</h4>
+            <p>Через персонажа можно дать волю разным эмоциям и посмотреть, как внутри откликаются разные тексты.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="audience-block reveal">
+        <div class="audience-title">
+          <span>02</span>
+          <h3>Для профессионалов</h3>
+        </div>
+        <div class="benefits benefits-three">
+          <article>
+            <h4>Импровизируем</h4>
+            <p>Тренируемся быстро входить в образ, менять интонацию на лету и работать с текстом без подготовки.</p>
+          </article>
+          <article>
+            <h4>Наслаждаемся свободой</h4>
+            <p>Здесь нет рамок, готовых интерпретаций и требований к тому, как именно надо играть.</p>
+          </article>
+          <article>
+            <h4>Открываем авторов</h4>
+            <p>Читки знакомят с живыми современными драматургами и дают материал для будущих постановок.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="audience-block reveal">
+        <div class="audience-title">
+          <span>03</span>
+          <h3>Для драматургов</h3>
+        </div>
+        <div class="benefits benefits-three">
+          <article>
+            <h4>Слышите аудиторию</h4>
+            <p>Автор получает честные реакции: что тронуло, что рассмешило, что хочется додумать.</p>
+          </article>
+          <article>
+            <h4>Находите неожиданные смыслы</h4>
+            <p>Чтецы могут увидеть в тексте то, что автор не закладывал, и вернуть пьесе свежий взгляд.</p>
+          </article>
+          <article>
+            <h4>Изучаете текст голосами</h4>
+            <p>Пьеса звучит без режиссерской интерпретации и декораций, а реплики сразу показывают свою живость.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section container gallery-section">
-      <div class="section-title reveal">
-        <p class="eyebrow">Атмосфера</p>
-        <h2>Кофе, барный шум, зрительский колокольчик и люди, которым интересно</h2>
+    <section id="formats" class="section formats">
+      <div class="section-heading reveal">
+        <h2>ФОРМАТЫ ВСТРЕЧ</h2>
       </div>
-      <div class="gallery">
-        <img class="reveal" src="assets/reading-table.jpg" alt="Участники читки за столом" />
-        <img class="reveal" src="assets/coffee-reading-poster.jpg" alt="Афиша камерной читки в кофейне" />
-        <img class="reveal" src="assets/venue-search.jpg" alt="Поиск новой площадки для читок" />
-      </div>
-    </section>
-
-    <section id="plays" class="section plays">
-      <div class="container plays-layout">
-        <div class="section-title reveal">
-          <p class="eyebrow">Что уже читали</p>
-          <h2>От Коляды и Садур до Данилова, Тупикиной и молодых авторов</h2>
-          <p>
-            В канале закреплен список прочитанных пьес: Иван Антонов, Николай Коляда,
-            Иван Вырыпаев, Нина Садур, Олег Богаев, Славомир Мрожек, Дмитрий Данилов,
-            Петр Вяткин, Надя Алексеева, Наталия Мошина, Никита Бородачев, Ксения Драгунская,
-            Валерия Темкина, Михаил Дурненков, Юлия Тупикина, Вильям Климачек и Иван Андреев.
-          </p>
-        </div>
-
-        <div class="play-list reveal" aria-label="Примеры прочитанных пьес">
-          <span>«Солнечная линия»</span>
-          <span>«Сережа очень тупой»</span>
-          <span>«Открытая вода»</span>
-          <span>«Путч, птицы и призраки»</span>
-          <span>«История Тони, рассказанная её стеклянным глазом»</span>
-          <span>«Как эстонские хиппи разрушили Советский Союз»</span>
-        </div>
+      <div class="format-grid">
+        <article class="format-card reveal">
+          <div class="format-icon" aria-hidden="true">Ч</div>
+          <h3>Читка для всех</h3>
+          <p>Записывайся, приходи, читай любую роль и получай удовольствие от текста и компании.</p>
+        </article>
+        <article class="format-card reveal">
+          <div class="format-icon" aria-hidden="true">З</div>
+          <h3>Читка на заказ</h3>
+          <p>Собирай друзей, коллег или семью. Подходит для дней рождения, корпоративов и теплых встреч.</p>
+        </article>
+        <article class="format-card reveal">
+          <div class="format-icon" aria-hidden="true">Т</div>
+          <h3>Походы в театр</h3>
+          <p>Выбираемся на премьеры и постановки, а после обсуждаем и делимся эмоциями.</p>
+        </article>
       </div>
     </section>
 
-    <section class="section container options">
-      <article class="option reveal">
-        <h3>Открытая читка</h3>
-        <p>Встречи 1-2 раза в месяц. Следующий анонс появляется в Telegram-канале.</p>
-      </article>
-      <article class="option reveal">
-        <h3>Читка для своих</h3>
-        <p>Отдельная встреча для друзей, коллег, дня рождения или семейного вечера.</p>
-      </article>
-      <article class="option reveal">
-        <h3>Предложения и пьесы</h3>
-        <p>Можно прислать текст, идею площадки или позвать проект в коллаборацию.</p>
-      </article>
+    <section class="section reviews">
+      <div class="section-heading reveal">
+        <h2>ОТЗЫВЫ</h2>
+      </div>
+      <div class="reviews-grid">
+        <figure class="review reveal">
+          <blockquote>Очень безопасная обстановка, чувствуется много доверия. Персонажи оживают, будто попала на спектакль.</blockquote>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Не просто кружок: здесь объединяется много интересных людей, ощущение будто все давние знакомые.</blockquote>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Близко по атмосфере, темпу и духу. Когда у меня остановка в творчестве, читка очень вдохновляет.</blockquote>
+        </figure>
+        <figure class="review reveal">
+          <blockquote>Никогда не знаю, что будет на встрече. Это прикол и всегда зарядка для мозга.</blockquote>
+        </figure>
+      </div>
     </section>
 
-    <section id="join" class="section join">
-      <div class="container join-layout reveal">
-        <div>
-          <p class="eyebrow">Хочу на читку</p>
-          <h2>Напиши организатору и приходи читать, смотреть, сверкать, болтать и улыбаться</h2>
-        </div>
-        <div class="join-actions">
-          <a class="button primary" href="https://t.me/purpur_finch?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D0%B0%D1%81%D1%82%D1%8C%20%D0%BD%D0%B0%20%D1%87%D0%B8%D1%82%D0%BA%D1%83.%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%2C%20%D0%BF%D0%BE%D0%B6%D0%B0%D0%BB%D1%83%D0%B9%D1%81%D1%82%D0%B0%2C%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%B1%D0%BB%D0%B8%D0%B6%D0%B0%D0%B9%D1%88%D0%B0%D1%8F%3F" target="_blank" rel="noopener">Записаться на читку</a>
-          <a class="button secondary light" href="https://t.me/tut_drama" target="_blank" rel="noopener">Открыть канал</a>
-        </div>
+    <section id="faq" class="section faq">
+      <div class="section-heading reveal">
+        <h2>ГЛУПЫХ ВОПРОСОВ НЕ БЫВАЕТ</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details>
+          <summary>Кто может прийти на читку?</summary>
+          <p>К нам можно всем. На читки приходят люди любого возраста, специальные навыки или опыт не требуются.</p>
+        </details>
+        <details>
+          <summary>А если я ни разу не читал по ролям?</summary>
+          <p>Идеально. Мы все когда-то начинали. Главное - желание и позитивный настрой, а роль найдется каждому.</p>
+        </details>
+        <details>
+          <summary>Можно ли не читать вслух?</summary>
+          <p>Да, можно остаться зрителем. Главное делать на встрече только то, что хочется.</p>
+        </details>
+        <details>
+          <summary>Хочу, но стесняюсь. Что делать?</summary>
+          <p>Стесняться нормально. На каждую встречу приходят новички, поэтому одиноко точно не будет.</p>
+        </details>
+        <details>
+          <summary>Где проходят встречи?</summary>
+          <p>В уютных пространствах Москвы: барах, кофейнях, галереях и иногда даже в парках. Следите за анонсами.</p>
+        </details>
+        <details>
+          <summary>Можно ли вернуть билет?</summary>
+          <p>Да, билет полностью возвращается при отмене встречи.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contact section-band">
+      <div class="contact-copy reveal">
+        <h2>ХОЧЕШЬ УЗНАТЬ БОЛЬШЕ ИЛИ ПРЕДЛОЖИТЬ ИДЕЮ?</h2>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="button button-primary" href="mailto:anastasia15blz@gmail.ru">Написать на почту</a>
+        <a class="button button-secondary" href="https://t.me/tut_drama" target="_blank" rel="noopener">Открыть Telegram</a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <span>В поиске драмы</span>
-      <span>Читаем пьесы по ролям, обсуждаем и шутим шутки</span>
-    </div>
+    <span>В поиске драмы</span>
+    <span>Москва · современные пьесы · читки по ролям</span>
   </footer>
 
   <script src="script.js"></script>
