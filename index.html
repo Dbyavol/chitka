@@ -7,7 +7,7 @@
   <title>В поиске драмы</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oranienbaum&family=Oswald:wght@700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -19,26 +19,22 @@
       <a href="#why">Зачем идти</a>
       <a href="#formats">Форматы</a>
       <a href="#faq">FAQ</a>
+      <a href="#contact">Контакты</a>
     </nav>
-    <a class="header-link" href="https://t.me/tut_drama" target="_blank" rel="noopener">Канал</a>
+    <a class="header-link" href="https://t.me/tut_drama" target="_blank" rel="noopener" aria-label="Открыть Telegram" title="Telegram"><i data-lucide="send"></i></a>
   </header>
 
   <main id="top">
     <section class="hero section-band">
       <div class="hero-copy reveal">
-        <p class="eyebrow">Читки современных пьес по ролям</p>
         <h1>В поиске драмы</h1>
       </div>
       <div class="hero-media reveal">
-        <img src="assets/hero-meeting.jpg" alt="Участники читки сидят кругом в уютном пространстве" />
+        <img src="assets/hero-meeting.jpeg" alt="Участники читки сидят кругом в уютном пространстве" />
         <div class="hero-panel">
-          <p class="hero-mark" aria-hidden="true">***</p>
-          <p class="hero-lead">
-            Собираемся читать пьесы, пробовать роли, слушать друг друга и говорить о том,
-            что происходит с текстом прямо сейчас.
-          </p>
+          <p class="hero-lead">Читки современных пьес по ролям</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://t.me/tut_drama" target="_blank" rel="noopener">Подписаться на канал</a>
+            <a class="button button-primary" href="https://t.me/tut_drama" target="_blank" rel="noopener"><i data-lucide="send"></i>Подписаться на канал</a>
             <a class="button button-secondary hero-button" href="#formats">Узнать про форматы</a>
           </div>
         </div>
@@ -55,12 +51,12 @@
               чтобы читать современные пьесы по ролям, обсуждать, спорить и шутить шутки.
             </p>
             <p>
-              Наши встречи - это безопасная сцена, где каждый может попробовать себя
+              Наши встречи - это <span class="text-accent">безопасная сцена</span>, где каждый может попробовать себя
               в роли героя или остаться зрителем. Мы ценим открытость, юмор и смелость
               пробовать новое. А еще любим вместе ходить в театр.
             </p>
             <p>
-              Мы читаем современных драматургов и очень радуемся, когда они приходят
+              Мы читаем <span class="text-accent">современных драматургов</span> и очень радуемся, когда они приходят
               к нам на встречи. Нашими гостями уже были Дмитрий Данилов, Надя Алексеева,
               Петр Вяткин, Валерия Темкина и др.
             </p>
@@ -74,27 +70,35 @@
 
     <section id="process" class="section process">
       <div class="section-heading reveal">
-        <h2>А КАК ПРОХОДИТ ЧИТКА?</h2>
+        <h2>КАК ПРОХОДИТ ЧИТКА?</h2>
       </div>
       <div class="process-grid">
         <article class="process-item reveal">
-          <span>01</span>
-          <h3>Собираемся</h3>
+          <div class="process-item-heading">
+            <span>01</span>
+            <h3>Собираемся</h3>
+          </div>
           <p>Приходим в уютное пространство Москвы: бар, кофейню, галерею или другое место, где легко разговаривать.</p>
         </article>
         <article class="process-item reveal">
-          <span>02</span>
-          <h3>Разбираем роли</h3>
+          <div class="process-item-heading">
+            <span>02</span>
+            <h3>Разбираем роли</h3>
+          </div>
           <p>Роли распределяются на месте. Если сегодня хочется наблюдать, можно просто слушать.</p>
         </article>
         <article class="process-item reveal">
-          <span>03</span>
-          <h3>Читаем с листа</h3>
+          <div class="process-item-heading">
+            <span>03</span>
+            <h3>Читаем с листа</h3>
+          </div>
           <p>Без подготовки и давления. Ошибки, паузы и неожиданные интонации становятся частью процесса.</p>
         </article>
         <article class="process-item reveal">
-          <span>04</span>
-          <h3>Обсуждаем</h3>
+          <div class="process-item-heading">
+            <span>04</span>
+            <h3>Обсуждаем</h3>
+          </div>
           <p>После чтения говорим о тексте, персонажах, смыслах, авторе и о том, что вдруг отозвалось лично.</p>
         </article>
       </div>
@@ -105,72 +109,55 @@
         <h2>ЗАЧЕМ ПРИХОДИТЬ НА ЧИТКУ?</h2>
       </div>
 
-      <div class="audience-block reveal">
-        <div class="audience-title">
-          <span>01</span>
-          <h3>Для любителей</h3>
-        </div>
-        <div class="benefits">
-          <article>
-            <h4>Тренируем публичные выступления</h4>
-            <p>Вы читаете в спокойной среде, где ошибки - это норма. Голос звучит увереннее, а страх постепенно отступает.</p>
-          </article>
-          <article>
-            <h4>Знакомимся с классными людьми</h4>
-            <p>Читка объединяет: вместе смеемся над абсурдными репликами, ищем смыслы и создаем что-то живое.</p>
-          </article>
-          <article>
-            <h4>Говорим о серьезном</h4>
-            <p>Обсуждение помогает выйти из рутины, встретиться с актуальными текстами и театральными темами.</p>
-          </article>
-          <article>
-            <h4>Пробуем новые роли</h4>
-            <p>Через персонажа можно дать волю разным эмоциям и посмотреть, как внутри откликаются разные тексты.</p>
-          </article>
-        </div>
+      <div class="why-tabs reveal" role="tablist" aria-label="Кому подойдут читки">
+        <button class="why-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="why-lovers" id="why-tab-lovers" data-why-tab="lovers">Любителям</button>
+        <button class="why-tab" type="button" role="tab" aria-selected="false" aria-controls="why-pros" id="why-tab-pros" data-why-tab="pros">Профессионалам</button>
+        <button class="why-tab" type="button" role="tab" aria-selected="false" aria-controls="why-authors" id="why-tab-authors" data-why-tab="authors">Драматургам</button>
       </div>
 
-      <div class="audience-block reveal">
-        <div class="audience-title">
-          <span>02</span>
-          <h3>Для профессионалов</h3>
+      <section class="why-pane is-active reveal" id="why-lovers" role="tabpanel" aria-labelledby="why-tab-lovers" data-why-pane="lovers">
+        <h3 class="why-pane-title">ДЛЯ ЛЮБИТЕЛЕЙ</h3>
+        <div class="why-stage why-stage-lovers">
+          <article class="why-tile why-tile-a"><h4>Тренируем публичные выступления</h4><p>Вы читаете в спокойной среде, где ошибки - это норма. Голос звучит увереннее, а страх отступает.</p></article>
+          <article class="why-tile why-tile-b"><h4>Знакомимся с классными людьми</h4><p>Читка объединяет: вместе смеемся над абсурдными репликами, ищем смыслы и создаем что-то живое.</p></article>
+          <figure class="why-tile why-tile-c why-photo"><img src="assets/why-lovers-people.jpg" alt="Участники читки в пространстве" /></figure>
+          <article class="why-tile why-tile-d is-dark"><h4>Говорим о серьезном</h4><p>Обсуждение помогает выйти из рутины, встретиться с актуальными текстами и театральными темами.</p></article>
+          <figure class="why-tile why-tile-e why-photo"><img src="assets/why-lovers-pink.jpg" alt="Участница читки в розовом свитере" /></figure>
+          <article class="why-tile why-tile-f"><h4>Пробуем новые роли</h4><p>Через персонажа можно дать волю разным эмоциям и посмотреть, как внутри откликаются разные тексты.</p></article>
         </div>
-        <div class="benefits benefits-three">
-          <article>
-            <h4>Импровизируем</h4>
-            <p>Тренируемся быстро входить в образ, менять интонацию на лету и работать с текстом без подготовки.</p>
-          </article>
-          <article>
-            <h4>Наслаждаемся свободой</h4>
-            <p>Здесь нет рамок, готовых интерпретаций и требований к тому, как именно надо играть.</p>
-          </article>
-          <article>
-            <h4>Открываем авторов</h4>
-            <p>Читки знакомят с живыми современными драматургами и дают материал для будущих постановок.</p>
-          </article>
+        <div class="why-gallery why-gallery-lovers">
+          <figure><img src="assets/why-lovers-phones.jpg" alt="Участники читки читают текст с телефонов" /></figure>
+          <figure><img src="assets/why-lovers-talk.jpg" alt="Участницы обсуждают встречу" /></figure>
         </div>
-      </div>
+      </section>
 
-      <div class="audience-block reveal">
-        <div class="audience-title">
-          <span>03</span>
-          <h3>Для драматургов</h3>
+      <section class="why-pane" id="why-pros" role="tabpanel" aria-labelledby="why-tab-pros" data-why-pane="pros" hidden>
+        <h3 class="why-pane-title">ДЛЯ ПРОФЕССИОНАЛОВ</h3>
+        <div class="why-stage why-stage-pros">
+          <article class="why-tile why-tile-a"><h4>Импровизируем</h4><p>Тренируемся быстро входить в образ, менять интонацию на лету и работать с текстом без подготовки.</p></article>
+          <figure class="why-tile why-tile-b why-photo"><img src="assets/why-pros-cafe.jpg" alt="Участник читки в кафе" /></figure>
+          <figure class="why-tile why-tile-c why-photo"><img src="assets/why-pros-listener.jpg" alt="Участница слушает читку" /></figure>
+          <article class="why-tile why-tile-d"><h4>Наслаждаемся полной свободой</h4><p>Здесь нет рамок, готовых интерпретаций и требований к тому, как именно надо играть.</p></article>
+          <article class="why-tile why-tile-f is-dark"><h4>Открываем новых авторов</h4><p>Читки знакомят с живыми современными драматургами, которых вы могли пропустить.</p></article>
         </div>
-        <div class="benefits benefits-three">
-          <article>
-            <h4>Слышите аудиторию</h4>
-            <p>Автор получает честные реакции: что тронуло, что рассмешило, что хочется додумать.</p>
-          </article>
-          <article>
-            <h4>Находите неожиданные смыслы</h4>
-            <p>Чтецы могут увидеть в тексте то, что автор не закладывал, и вернуть пьесе свежий взгляд.</p>
-          </article>
-          <article>
-            <h4>Изучаете текст голосами</h4>
-            <p>Пьеса звучит без режиссерской интерпретации и декораций, а реплики сразу показывают свою живость.</p>
-          </article>
+        <div class="why-gallery why-gallery-pros">
+          <figure><img src="assets/why-pros-reader.jpg" alt="Участник читки читает текст" /></figure>
+          <figure><img src="assets/why-pros-portrait.jpg" alt="Участник читки в пространстве" /></figure>
         </div>
-      </div>
+      </section>
+
+      <section class="why-pane" id="why-authors" role="tabpanel" aria-labelledby="why-tab-authors" data-why-pane="authors" hidden>
+        <h3 class="why-pane-title">ДЛЯ ДРАМАТУРГОВ</h3>
+        <div class="why-stage why-stage-authors">
+          <figure class="why-tile why-tile-c why-photo"><img src="assets/why-authors-circle.jpg" alt="Участники читки в кругу" /></figure>
+          <article class="why-tile why-tile-a"><h4>Знакомство с аудиторией и обратная связь</h4><p>Драматург слышит честные реакции: что тронуло, что восхитило, что хочется додумать.</p></article>
+          <article class="why-tile why-tile-b"><h4>Неожиданные смыслы и открытия</h4><p>Чтецы находят в тексте то, что сам автор не закладывал, и помогают увидеть пьесу свежим взглядом.</p></article>
+          <article class="why-tile why-tile-f is-dark"><h4>Изучение текста</h4><p>Автор слышит пьесу голосами обычных людей - без режиссерской интерпретации и декораций.</p></article>
+        </div>
+        <div class="why-gallery why-gallery-authors">
+          <figure><img src="assets/why-authors-group.jpg" alt="Участники собрались на читку" /></figure>
+        </div>
+      </section>
     </section>
 
     <section id="formats" class="section formats">
@@ -179,40 +166,20 @@
       </div>
       <div class="format-grid">
         <article class="format-card reveal">
-          <div class="format-icon" aria-hidden="true">Ч</div>
+          <div class="format-icon" aria-hidden="true"><i data-lucide="users-round"></i></div>
           <h3>Читка для всех</h3>
           <p>Записывайся, приходи, читай любую роль и получай удовольствие от текста и компании.</p>
         </article>
         <article class="format-card reveal">
-          <div class="format-icon" aria-hidden="true">З</div>
+          <div class="format-icon" aria-hidden="true"><i data-lucide="briefcase-business"></i></div>
           <h3>Читка на заказ</h3>
           <p>Собирай друзей, коллег или семью. Подходит для дней рождения, корпоративов и теплых встреч.</p>
         </article>
         <article class="format-card reveal">
-          <div class="format-icon" aria-hidden="true">Т</div>
+          <div class="format-icon" aria-hidden="true"><i data-lucide="drama"></i></div>
           <h3>Походы в театр</h3>
           <p>Выбираемся на премьеры и постановки, а после обсуждаем и делимся эмоциями.</p>
         </article>
-      </div>
-    </section>
-
-    <section class="section reviews">
-      <div class="section-heading reveal">
-        <h2>ОТЗЫВЫ</h2>
-      </div>
-      <div class="reviews-grid">
-        <figure class="review reveal">
-          <blockquote>Очень безопасная обстановка, чувствуется много доверия. Персонажи оживают, будто попала на спектакль.</blockquote>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Не просто кружок: здесь объединяется много интересных людей, ощущение будто все давние знакомые.</blockquote>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Близко по атмосфере, темпу и духу. Когда у меня остановка в творчестве, читка очень вдохновляет.</blockquote>
-        </figure>
-        <figure class="review reveal">
-          <blockquote>Никогда не знаю, что будет на встрече. Это прикол и всегда зарядка для мозга.</blockquote>
-        </figure>
       </div>
     </section>
 
@@ -248,13 +215,13 @@
       </div>
     </section>
 
-    <section class="contact section-band">
+    <section id="contact" class="contact section-band">
       <div class="contact-copy reveal">
         <h2>ХОЧЕШЬ УЗНАТЬ БОЛЬШЕ ИЛИ ПРЕДЛОЖИТЬ ИДЕЮ?</h2>
       </div>
       <div class="contact-actions reveal">
         <a class="button button-primary" href="mailto:anastasia15blz@gmail.ru">Написать на почту</a>
-        <a class="button button-secondary" href="https://t.me/tut_drama" target="_blank" rel="noopener">Открыть Telegram</a>
+        <a class="button button-secondary" href="https://t.me/tut_drama" target="_blank" rel="noopener"><i data-lucide="send"></i>Открыть Telegram</a>
       </div>
     </section>
   </main>
@@ -264,6 +231,7 @@
     <span>Москва · современные пьесы · читки по ролям</span>
   </footer>
 
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
