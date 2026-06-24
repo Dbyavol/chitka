@@ -972,6 +972,17 @@ details p {
     min-height: 220px;
   }
 
+  .process-item h3,
+  .process-item:nth-child(2) h3,
+  .process-item:nth-child(3) h3 {
+    font-size: 1.4rem;
+  }
+
+  .process-item p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+
   .process-item span {
     margin-bottom: 0;
   }
