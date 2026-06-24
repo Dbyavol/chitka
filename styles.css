@@ -102,7 +102,7 @@ a {
   align-items: center;
   gap: 22px;
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: clamp(1rem, 1.1vw, 1.15rem);
   font-weight: 700;
 }
 
@@ -137,6 +137,7 @@ a {
 
 .hero {
   display: grid;
+  container-type: inline-size;
   grid-template-rows: auto auto;
   align-content: start;
   row-gap: clamp(24px, 3vw, 44px);
@@ -172,9 +173,11 @@ h1 {
   max-width: none;
   color: var(--red);
   font-family: "Oswald", "Arial Narrow", Arial, sans-serif;
-  font-size: clamp(4.4rem, 12.6vw, 12rem);
+  font-size: clamp(1.65rem, 11vw, 12rem);
+  font-size: clamp(1.65rem, 11.8cqw, 12rem);
   font-weight: 700;
   line-height: 0.84;
+  white-space: nowrap;
   text-transform: uppercase;
 }
 
@@ -428,8 +431,8 @@ h4 {
 }
 
 .process-item-heading {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr);
   align-items: center;
   gap: 12px;
 }
@@ -437,14 +440,22 @@ h4 {
 
 .process-item h3 {
   margin: 0;
-  flex: 0 0 auto;
-  font-size: clamp(1.55rem, 2vw, 2rem);
+  min-width: 0;
+  font-size: clamp(1rem, 2.05vw, 3.4rem);
   white-space: nowrap;
+}
+
+.process-item:nth-child(2) h3 {
+  font-size: clamp(1rem, 1.55vw, 2.55rem);
+}
+
+.process-item:nth-child(3) h3 {
+  font-size: clamp(1rem, 1.85vw, 3rem);
 }
 
 .process-item p {
   margin-top: 18px;
-  font-size: clamp(1.12rem, 1.45vw, 1.35rem);
+  font-size: clamp(0.9rem, 1vw, 1.2rem);
   line-height: 1.45;
 }
 
@@ -884,7 +895,8 @@ details p {
   }
 
   h1 {
-    font-size: clamp(4rem, 18vw, 6.6rem);
+    font-size: clamp(1.65rem, 11vw, 6.6rem);
+    font-size: clamp(1.65rem, 11.8cqw, 6.6rem);
     line-height: 0.88;
   }
 
@@ -1009,6 +1021,34 @@ details p {
   max-width: none;
   font-size: clamp(3rem, 6.9vw, 8.7rem);
   white-space: nowrap;
+}
+
+@media (min-width: 1440px) {
+  .why-tile h4 {
+    font-size: clamp(2rem, 2.3vw, 3rem);
+  }
+
+  .why-tile p {
+    font-size: clamp(1.1rem, 1.4vw, 1.55rem);
+    line-height: 1.32;
+  }
+
+  .format-card {
+    min-height: clamp(300px, 20vw, 390px);
+    grid-template-rows: auto auto;
+    align-content: start;
+    padding: clamp(28px, 2vw, 42px);
+    row-gap: clamp(18px, 1.5vw, 28px);
+  }
+
+  .format-card h3 {
+    font-size: clamp(2rem, 2.4vw, 3rem);
+  }
+
+  .format-card p {
+    font-size: clamp(1.2rem, 1.6vw, 1.75rem);
+    line-height: 1.42;
+  }
 }
 
 @media (max-width: 680px) {
