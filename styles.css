@@ -98,12 +98,15 @@ a {
 }
 
 .nav {
+  position: absolute;
+  left: 50%;
   display: flex;
   align-items: center;
   gap: 22px;
   color: var(--muted);
   font-size: clamp(1rem, 1.1vw, 1.15rem);
   font-weight: 700;
+  transform: translateX(-50%);
 }
 
 .nav a,
@@ -117,6 +120,7 @@ a {
 }
 
 .header-link {
+  margin-left: auto;
   width: 42px;
   min-height: 40px;
   display: inline-flex;
@@ -441,16 +445,8 @@ h4 {
 .process-item h3 {
   margin: 0;
   min-width: 0;
-  font-size: clamp(1rem, 2.05vw, 3.4rem);
-  white-space: nowrap;
-}
-
-.process-item:nth-child(2) h3 {
   font-size: clamp(1rem, 1.55vw, 2.55rem);
-}
-
-.process-item:nth-child(3) h3 {
-  font-size: clamp(1rem, 1.85vw, 3rem);
+  white-space: nowrap;
 }
 
 .process-item p {
@@ -778,7 +774,7 @@ details p {
   display: flex;
   justify-content: space-between;
   gap: 18px;
-  padding: 26px 0 36px;
+  padding: 26px clamp(20px, 3vw, 54px) 36px;
   color: var(--muted);
   border-top: 1px solid var(--line);
   font-size: 0.92rem;
